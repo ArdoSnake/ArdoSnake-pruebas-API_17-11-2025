@@ -1,0 +1,111 @@
+/* ------------------- */
+/* ESTILOS GENERALES   */
+/* ------------------- */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    transition: 0.3s;
+    background-color: #f3f3f3;
+    color: #111;
+}
+
+/* MODO OSCURO */
+body.oscuro {
+    background-color: #121212;
+    color: #f1f1f1;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#modo-toggle {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #0a84ff;
+    color: white;
+}
+
+#modo-toggle:hover {
+    background-color: #006edc;
+}
+
+/* INTRO */
+.intro {
+    margin-top: 10px;
+}
+
+/* CONTENEDOR */
+.contenedor {
+    margin-top: 20px;
+}
+
+/* INPUT */
+input {
+    padding: 12px;
+    width: 240px;
+    border-radius: 8px;
+    border: 2px solid #0a84ff;
+    font-size: 1rem;
+    transition: 0.2s;
+}
+
+/* quita botones de subir/bajar del input */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type=number] {
+    appearance: textfield;
+}
+
+input:focus {
+    border-color: #006edc;
+    outline: none;
+}
+
+/* BOTÓN CONVERTIR */
+.btn-convertir {
+    margin-top: 15px;
+    padding: 12px 18px;
+    background-color: #0a84ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.2s;
+}
+
+.btn-convertir:hover {
+    background-color: #006edc;
+}
+
+/* RESULTADOS */
+.resultados {
+    margin-top: 25px;
+    padding: 15px;
+    border: 2px solid #0a84ff;
+    border-radius: 8px;
+    width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 40px;
+    padding: 10px;
+    text-align: center;
+    opacity: 0.6;
+    font-size: 0.9rem;
+}
